@@ -1,0 +1,11 @@
+{
+	"command": "python3 backend/run.py",
+	"build_path": "appsail_build",
+	"stack": "python_3_11",
+	"env_variables": {
+		"GEMINI_MODEL": "gemini-3.5-flash-lite",
+		"DATA_DIR": "/tmp/lexforge"
+	},
+	"memory": 512,
+	"scripts": {}
+}

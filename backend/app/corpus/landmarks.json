@@ -1,0 +1,19 @@
+{
+  "_note": "Curated numbers for the dashboard charts. Each number MUST be backed by a verbatim quote, which the Citation Verifier re-checks on every request. A failed quote is shown as 'Not found in corpus' and left out of the chart.",
+  "breach_deadlines": [
+    {"section_id": "CERTIN-2022-Dir(ii)", "label": "CERT-In", "jurisdiction": "India", "hours": 6,
+     "quote": "within 6 hours of noticing such incidents"},
+    {"section_id": "GDPR-Art33(1)", "label": "GDPR", "jurisdiction": "EU", "hours": 72,
+     "quote": "not later than 72 hours after having become aware of it"},
+    {"section_id": "HIPAA-45CFR164.404(b)", "label": "HIPAA", "jurisdiction": "US", "hours": 1440,
+     "quote": "in no case later than 60 calendar days after discovery of a breach"}
+  ],
+  "child_ages": [
+    {"section_id": "COPPA-15USC6501(1)", "label": "COPPA", "jurisdiction": "US", "age": 13,
+     "quote": "an individual under the age of 13"},
+    {"section_id": "GDPR-Art8(1)", "label": "GDPR", "jurisdiction": "EU", "age": 16,
+     "quote": "the child is at least 16 years old"},
+    {"section_id": "DPDP-S2(f)", "label": "DPDP", "jurisdiction": "India", "age": 18,
+     "quote": "an individual who has not completed the age of eighteen years"}
+  ]
+}

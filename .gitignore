@@ -1,0 +1,21 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+backend/data/
+.pytest_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+# Old draft code (kept locally for reference)
+_draft/
+# Catalyst build output
+appsail_build/
+
+# Catalyst local login/config
+.catalystrc
+
+# Logs and local tools
+*.log
+tools/

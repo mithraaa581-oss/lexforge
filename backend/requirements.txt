@@ -1,0 +1,12 @@
+# Web server
+fastapi
+uvicorn
+# Google Gemini
+google-genai
+# Reads the .env file
+python-dotenv
+# Uses the operating system's certificate store (fixes SSL errors on office networks)
+truststore
+# Tests
+pytest
+httpx

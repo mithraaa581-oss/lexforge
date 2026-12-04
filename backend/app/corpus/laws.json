@@ -1,0 +1,162 @@
+[
+  {
+    "id": "GDPR-Art8(1)",
+    "law": "EU General Data Protection Regulation (GDPR)",
+    "jurisdiction": "EU",
+    "topic": "children",
+    "title": "Conditions applicable to child's consent",
+    "text": "Where point (a) of Article 6(1) applies, in relation to the offer of information society services directly to a child, the processing of the personal data of a child shall be lawful where the child is at least 16 years old. Where the child is below the age of 16 years, such processing shall be lawful only if and to the extent that consent is given or authorised by the holder of parental responsibility over the child. Member States may provide by law for a lower age for those purposes provided that such lower age is not below 13 years."
+  },
+  {
+    "id": "GDPR-Art9(1)",
+    "law": "EU General Data Protection Regulation (GDPR)",
+    "jurisdiction": "EU",
+    "topic": "sensitive data",
+    "title": "Processing of special categories of personal data",
+    "text": "Processing of personal data revealing racial or ethnic origin, political opinions, religious or philosophical beliefs, or trade union membership, and the processing of genetic data, biometric data for the purpose of uniquely identifying a natural person, data concerning health or data concerning a natural person's sex life or sexual orientation shall be prohibited."
+  },
+  {
+    "id": "GDPR-Art17(1)",
+    "law": "EU General Data Protection Regulation (GDPR)",
+    "jurisdiction": "EU",
+    "topic": "erasure",
+    "title": "Right to erasure ('right to be forgotten')",
+    "text": "The data subject shall have the right to obtain from the controller the erasure of personal data concerning him or her without undue delay and the controller shall have the obligation to erase personal data without undue delay where one of the following grounds applies:"
+  },
+  {
+    "id": "GDPR-Art33(1)",
+    "law": "EU General Data Protection Regulation (GDPR)",
+    "jurisdiction": "EU",
+    "topic": "breach notification",
+    "title": "Notification of a personal data breach to the supervisory authority",
+    "text": "In the case of a personal data breach, the controller shall without undue delay and, where feasible, not later than 72 hours after having become aware of it, notify the personal data breach to the supervisory authority competent in accordance with Article 55, unless the personal data breach is unlikely to result in a risk to the rights and freedoms of natural persons. Where the notification to the supervisory authority is not made within 72 hours, it shall be accompanied by reasons for the delay."
+  },
+  {
+    "id": "GDPR-Art44",
+    "law": "EU General Data Protection Regulation (GDPR)",
+    "jurisdiction": "EU",
+    "topic": "cross-border transfer",
+    "title": "General principle for transfers",
+    "text": "Any transfer of personal data which are undergoing processing or are intended for processing after transfer to a third country or to an international organisation shall take place only if, subject to the other provisions of this Regulation, the conditions laid down in this Chapter are complied with by the controller and processor, including for onward transfers of personal data from the third country or an international organisation to another third country or to another international organisation."
+  },
+  {
+    "id": "DPDP-S2(f)",
+    "law": "India Digital Personal Data Protection Act, 2023",
+    "jurisdiction": "India",
+    "topic": "children",
+    "title": "Definition of child",
+    "text": "\"child\" means an individual who has not completed the age of eighteen years;"
+  },
+  {
+    "id": "DPDP-S8(6)",
+    "law": "India Digital Personal Data Protection Act, 2023",
+    "jurisdiction": "India",
+    "topic": "breach notification",
+    "title": "Intimation of personal data breach",
+    "text": "In the event of a personal data breach, the Data Fiduciary shall give the Board and each affected Data Principal, intimation of such breach in such form and manner as may be prescribed."
+  },
+  {
+    "id": "DPDP-S9(1)",
+    "law": "India Digital Personal Data Protection Act, 2023",
+    "jurisdiction": "India",
+    "topic": "children",
+    "title": "Processing of personal data of children",
+    "text": "The Data Fiduciary shall, before processing any personal data of a child or a person with disability who has a lawful guardian obtain verifiable consent of the parent of such child or the lawful guardian, as the case may be, in such manner as may be prescribed."
+  },
+  {
+    "id": "DPDP-S12(3)",
+    "law": "India Digital Personal Data Protection Act, 2023",
+    "jurisdiction": "India",
+    "topic": "erasure",
+    "title": "Right to correction and erasure",
+    "text": "A Data Principal shall make a request in such manner as may be prescribed to the Data Fiduciary for erasure of her personal data, and upon receipt of such a request, the Data Fiduciary shall erase her personal data unless retention of the same is necessary for the specified purpose or for compliance with any law for the time being in force."
+  },
+  {
+    "id": "DPDP-S16(1)",
+    "law": "India Digital Personal Data Protection Act, 2023",
+    "jurisdiction": "India",
+    "topic": "data localization",
+    "title": "Processing of personal data outside India",
+    "text": "The Central Government may, by notification, restrict the transfer of personal data by a Data Fiduciary for processing to such country or territory outside India as may be so notified."
+  },
+  {
+    "id": "RBI-2018-PSD-Para2(i)",
+    "law": "RBI Circular on Storage of Payment System Data (2018)",
+    "jurisdiction": "India",
+    "topic": "data localization",
+    "title": "Storage of payment system data",
+    "text": "All system providers shall ensure that the entire data relating to payment systems operated by them are stored in a system only in India."
+  },
+  {
+    "id": "COPPA-15USC6501(1)",
+    "law": "US Children's Online Privacy Protection Act (COPPA)",
+    "jurisdiction": "US",
+    "topic": "children",
+    "title": "Definition of child",
+    "text": "The term \"child\" means an individual under the age of 13."
+  },
+  {
+    "id": "CCPA-1798.105(a)",
+    "law": "California Consumer Privacy Act (CCPA)",
+    "jurisdiction": "US-CA",
+    "topic": "erasure",
+    "title": "Consumers' right to delete personal information",
+    "text": "A consumer shall have the right to request that a business delete any personal information about the consumer which the business has collected from the consumer."
+  },
+  {
+    "id": "CLOUD-18USC2713",
+    "law": "US CLOUD Act (18 U.S.C. 2713)",
+    "jurisdiction": "US",
+    "topic": "cross-border access",
+    "title": "Required preservation and disclosure of communications and records",
+    "text": "A provider of electronic communication service or remote computing service shall comply with the obligations of this chapter to preserve, backup, or disclose the contents of a wire or electronic communication and any record or other information pertaining to a customer or subscriber within such provider's possession, custody, or control, regardless of whether such communication, record, or other information is located within or outside of the United States."
+  },
+  {
+    "id": "PIPL-Art40",
+    "law": "China Personal Information Protection Law (PIPL), English translation",
+    "jurisdiction": "China",
+    "topic": "data localization",
+    "title": "Domestic storage by CIIOs and large-volume handlers",
+    "text": "Critical information infrastructure operators and personal information handlers handling personal information reaching quantities provided by the State cybersecurity and informatization department shall store personal information collected and produced within the borders of the People's Republic of China domestically."
+  },
+  {
+    "id": "GDPR-Art17(3)(b)",
+    "law": "EU General Data Protection Regulation (GDPR)",
+    "jurisdiction": "EU",
+    "topic": "erasure",
+    "title": "Exception to erasure: legal obligation",
+    "text": "Paragraphs 1 and 2 shall not apply to the extent that processing is necessary: (b) for compliance with a legal obligation which requires processing by Union or Member State law to which the controller is subject or for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller;"
+  },
+  {
+    "id": "GDPR-Art34(1)",
+    "law": "EU General Data Protection Regulation (GDPR)",
+    "jurisdiction": "EU",
+    "topic": "breach notification",
+    "title": "Communication of a personal data breach to the data subject",
+    "text": "When the personal data breach is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall communicate the personal data breach to the data subject without undue delay."
+  },
+  {
+    "id": "HIPAA-45CFR164.404(b)",
+    "law": "US HIPAA Breach Notification Rule (45 CFR 164.404)",
+    "jurisdiction": "US",
+    "topic": "breach notification",
+    "title": "Timeliness of notification to individuals",
+    "text": "Except as provided in § 164.412, a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."
+  },
+  {
+    "id": "CERTIN-2022-Dir(ii)",
+    "law": "CERT-In Directions under Section 70B(6) of the IT Act, 2000 (28 April 2022)",
+    "jurisdiction": "India",
+    "topic": "breach notification",
+    "title": "Reporting of cyber incidents within 6 hours",
+    "text": "Any service provider, intermediary, data centre, body corporate and Government organisation shall mandatorily report cyber incidents as mentioned in Annexure I to CERT-In within 6 hours of noticing such incidents or being brought to notice about such incidents."
+  },
+  {
+    "id": "CERTIN-2022-Dir(iv)",
+    "law": "CERT-In Directions under Section 70B(6) of the IT Act, 2000 (28 April 2022)",
+    "jurisdiction": "India",
+    "topic": "data localization",
+    "title": "Log retention within Indian jurisdiction",
+    "text": "All service providers, intermediaries, data centres, body corporate and Government organisations shall mandatorily enable logs of all their ICT systems and maintain them securely for a rolling period of 180 days and the same shall be maintained within the Indian jurisdiction."
+  }
+]
